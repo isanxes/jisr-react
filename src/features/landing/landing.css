@@ -1,0 +1,113 @@
+.landing-page {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  overflow: hidden;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 15% 85%, rgba(0, 92, 160, 0.28), transparent 35%),
+    radial-gradient(circle at 85% 15%, rgba(245, 168, 0, 0.2), transparent 30%),
+    #05070a;
+}
+
+.landing-content {
+  width: min(100%, 540px);
+  text-align: center;
+  animation: landing-enter 0.8s ease-out;
+}
+
+.landing-logo {
+  width: min(330px, 76vw);
+  display: block;
+  margin: 0 auto 20px;
+  object-fit: contain;
+  animation: logo-float 2.8s ease-in-out infinite;
+}
+
+.landing-content h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 800;
+}
+
+.landing-content p {
+  margin: 14px 0 22px;
+  color: #d1d5db;
+  font-size: 1.05rem;
+}
+
+.loading-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.loading-dots span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #f5a800;
+  animation: dot-bounce 0.9s ease-in-out infinite;
+}
+
+.loading-dots span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.loading-dots span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.start-button {
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 28px;
+  cursor: pointer;
+  background: #f5a800;
+  color: #111827;
+  font-weight: 700;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.start-button:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+@keyframes landing-enter {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes logo-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes dot-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+
+  50% {
+    transform: translateY(-7px);
+    opacity: 1;
+  }
+}

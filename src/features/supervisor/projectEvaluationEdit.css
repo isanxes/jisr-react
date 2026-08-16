@@ -1,0 +1,485 @@
+.project-evaluation-edit-page {
+  display: grid;
+  gap: 24px;
+}
+
+.evaluation-edit-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.evaluation-edit-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 14px;
+  color: #075da3;
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.evaluation-edit-kicker {
+  display: block;
+  margin-bottom: 8px;
+  color: #7b8aa0;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.evaluation-edit-header h2 {
+  margin: 0 0 9px;
+  color: #172033;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+.evaluation-edit-header p {
+  max-width: 780px;
+  margin: 0;
+  color: #718096;
+  line-height: 1.8;
+}
+
+.evaluation-edit-refresh-button,
+.evaluation-edit-retry-button,
+.evaluation-edit-save-button,
+.evaluation-edit-resubmit-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.evaluation-edit-refresh-button {
+  flex-shrink: 0;
+  border: 1px solid #dbe5ef;
+  color: #075da3;
+  background: #ffffff;
+}
+
+.evaluation-edit-refresh-button:hover:not(:disabled) {
+  border-color: #075da3;
+  background: #f5faff;
+}
+
+.evaluation-edit-refresh-button:disabled,
+.evaluation-edit-save-button:disabled,
+.evaluation-edit-resubmit-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.evaluation-edit-summary-card,
+.evaluation-edit-form,
+.evaluation-edit-state-card {
+  border: 1px solid #e3eaf3;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.05);
+}
+
+.evaluation-edit-success-message,
+.evaluation-edit-warning-message,
+.evaluation-edit-error-message {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px;
+  border-radius: 12px;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.evaluation-edit-success-message {
+  border: 1px solid #b7ebc6;
+  color: #15803d;
+  background: #ecfdf3;
+}
+
+.evaluation-edit-warning-message {
+  border: 1px solid #fde68a;
+  color: #92400e;
+  background: #fffbeb;
+}
+
+.evaluation-edit-error-message {
+  border: 1px solid #f6c7c3;
+  color: #b42318;
+  background: #fff8f7;
+}
+
+.evaluation-edit-summary-card {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  padding: 20px;
+}
+
+.evaluation-edit-summary-card > div {
+  display: grid;
+  gap: 5px;
+}
+
+.evaluation-edit-summary-card span,
+.evaluation-edit-general-comment > span,
+.evaluation-edit-items-heading span,
+.evaluation-edit-item-header span,
+.evaluation-edit-item-card label > span,
+.evaluation-resubmit-dialog-form label > span {
+  color: #075da3;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.evaluation-edit-summary-card strong {
+  overflow-wrap: anywhere;
+  color: #26364b;
+  font-size: 0.94rem;
+}
+
+.evaluation-edit-summary-card small {
+  color: #718096;
+}
+
+.evaluation-edit-form {
+  display: grid;
+  gap: 22px;
+  padding: clamp(20px, 3vw, 28px);
+}
+
+.evaluation-edit-general-comment,
+.evaluation-edit-item-card label,
+.evaluation-resubmit-dialog-form label {
+  display: grid;
+  gap: 8px;
+}
+
+.evaluation-edit-form textarea,
+.evaluation-edit-form input,
+.evaluation-resubmit-dialog-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d8e2ed;
+  border-radius: 11px;
+  outline: none;
+  color: #26364b;
+  background: #ffffff;
+  font: inherit;
+  line-height: 1.75;
+}
+
+.evaluation-edit-form textarea,
+.evaluation-resubmit-dialog-form textarea {
+  resize: vertical;
+}
+
+.evaluation-edit-form textarea:focus,
+.evaluation-edit-form input:focus,
+.evaluation-resubmit-dialog-form textarea:focus {
+  border-color: #075da3;
+  box-shadow: 0 0 0 3px rgba(7, 93, 163, 0.1);
+}
+
+.evaluation-edit-form input:disabled,
+.evaluation-edit-form textarea:disabled {
+  color: #667085;
+  background: #f8fafc;
+}
+
+.evaluation-edit-items-section {
+  display: grid;
+  gap: 16px;
+}
+
+.evaluation-edit-items-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.evaluation-edit-items-heading h3 {
+  margin: 5px 0 0;
+  color: #1d2a3d;
+  font-size: 1.12rem;
+}
+
+.evaluation-edit-items-heading > strong {
+  padding: 7px 10px;
+  border-radius: 999px;
+  color: #526d88;
+  background: #f1f5f9;
+  font-size: 0.8rem;
+}
+
+.evaluation-edit-empty-items {
+  padding: 14px;
+  border-radius: 10px;
+  color: #718096;
+  background: #f8fafc;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.evaluation-edit-items-list {
+  display: grid;
+  gap: 14px;
+}
+
+.evaluation-edit-item-card {
+  display: grid;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid #e7eef6;
+  border-radius: 15px;
+  background: #fbfcfe;
+}
+
+.evaluation-edit-item-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.evaluation-edit-item-header h4 {
+  margin: 5px 0 0;
+  color: #1f2937;
+  font-size: 1rem;
+}
+
+.evaluation-edit-item-header strong {
+  display: block;
+  margin-top: 5px;
+  color: #075da3;
+}
+
+.evaluation-edit-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.evaluation-edit-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 18px;
+  border-top: 1px solid #e8eef5;
+}
+
+.evaluation-edit-save-button {
+  border: 0;
+  color: #ffffff;
+  background: #075da3;
+}
+
+.evaluation-edit-save-button:hover:not(:disabled) {
+  background: #064d87;
+}
+
+.evaluation-edit-resubmit-button {
+  border: 0;
+  color: #ffffff;
+  background: #15803d;
+}
+
+.evaluation-edit-resubmit-button:hover:not(:disabled) {
+  background: #166534;
+}
+
+.evaluation-edit-state-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 28px;
+  color: #526277;
+}
+
+.evaluation-edit-state-card h2 {
+  margin: 0 0 6px;
+  color: #1f2937;
+  font-size: 1.06rem;
+}
+
+.evaluation-edit-state-card p {
+  margin: 0;
+  line-height: 1.75;
+}
+
+.evaluation-edit-state-card.is-error {
+  border-color: #fecdca;
+  color: #b42318;
+  background: #fffaf9;
+}
+
+.evaluation-edit-retry-button {
+  margin-inline-start: auto;
+  border: 0;
+  color: #ffffff;
+  background: #b42318;
+}
+
+.evaluation-resubmit-dialog-overlay {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.56);
+}
+
+.evaluation-resubmit-dialog-card {
+  width: min(100%, 640px);
+  padding: clamp(20px, 4vw, 28px);
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.28);
+}
+
+.evaluation-resubmit-dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.evaluation-resubmit-dialog-header span {
+  display: block;
+  margin-bottom: 7px;
+  color: #075da3;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.evaluation-resubmit-dialog-header h3 {
+  margin: 0 0 8px;
+  color: #1f2937;
+  font-size: 1.16rem;
+}
+
+.evaluation-resubmit-dialog-header p {
+  margin: 0;
+  color: #6d7f94;
+  line-height: 1.75;
+}
+
+.evaluation-resubmit-dialog-close,
+.evaluation-resubmit-cancel-button,
+.evaluation-resubmit-submit-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.evaluation-resubmit-dialog-close,
+.evaluation-resubmit-cancel-button {
+  border: 1px solid #d9e3ed;
+  color: #53647a;
+  background: #ffffff;
+}
+
+.evaluation-resubmit-dialog-error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding: 12px;
+  border: 1px solid #f6c7c3;
+  border-radius: 11px;
+  color: #b42318;
+  background: #fff8f7;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.evaluation-resubmit-dialog-form {
+  display: grid;
+  gap: 20px;
+}
+
+.evaluation-resubmit-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid #e7edf4;
+}
+
+.evaluation-resubmit-submit-button {
+  border: 0;
+  color: #ffffff;
+  background: #15803d;
+}
+
+.evaluation-resubmit-submit-button:hover:not(:disabled) {
+  background: #166534;
+}
+
+.evaluation-resubmit-dialog-close:disabled,
+.evaluation-resubmit-cancel-button:disabled,
+.evaluation-resubmit-submit-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.evaluation-edit-spinner {
+  animation: evaluation-edit-spin 0.8s linear infinite;
+}
+
+@keyframes evaluation-edit-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 900px) {
+  .evaluation-edit-summary-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .evaluation-edit-header,
+  .evaluation-edit-state-card,
+  .evaluation-edit-item-header,
+  .evaluation-edit-form-actions,
+  .evaluation-resubmit-dialog-header,
+  .evaluation-resubmit-dialog-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .evaluation-edit-refresh-button,
+  .evaluation-edit-retry-button,
+  .evaluation-edit-save-button,
+  .evaluation-edit-resubmit-button,
+  .evaluation-resubmit-dialog-close,
+  .evaluation-resubmit-cancel-button,
+  .evaluation-resubmit-submit-button {
+    width: 100%;
+    margin-inline-start: 0;
+  }
+
+  .evaluation-edit-summary-card,
+  .evaluation-edit-fields-grid {
+    grid-template-columns: 1fr;
+  }
+}

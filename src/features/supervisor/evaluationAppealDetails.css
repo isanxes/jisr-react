@@ -1,0 +1,599 @@
+.evaluation-appeal-details-page {
+  display: grid;
+  gap: 24px;
+}
+
+.appeal-details-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.appeal-details-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 14px;
+  color: #075da3;
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.appeal-details-kicker {
+  display: block;
+  margin-bottom: 8px;
+  color: #7b8aa0;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.appeal-details-header h2 {
+  margin: 0 0 9px;
+  color: #172033;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+.appeal-details-header p {
+  max-width: 780px;
+  margin: 0;
+  color: #718096;
+  line-height: 1.8;
+}
+
+.appeal-details-refresh-button,
+.appeal-details-retry-button,
+.appeal-details-accept-button,
+.appeal-details-reject-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.appeal-details-refresh-button {
+  flex-shrink: 0;
+  border: 1px solid #dbe5ef;
+  color: #075da3;
+  background: #ffffff;
+}
+
+.appeal-details-refresh-button:hover:not(:disabled) {
+  border-color: #075da3;
+  background: #f5faff;
+}
+
+.appeal-details-refresh-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.appeal-details-overview-card,
+.appeal-details-reason-card,
+.appeal-details-review-notes-card,
+.appeal-evaluation-card,
+.appeal-details-actions-card,
+.appeal-details-closed-card,
+.appeal-details-state-card {
+  border: 1px solid #e3eaf3;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.05);
+}
+
+.appeal-details-success-message {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px;
+  border: 1px solid #b7ebc6;
+  border-radius: 12px;
+  color: #15803d;
+  background: #ecfdf3;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.appeal-details-overview-card {
+  display: grid;
+  grid-template-columns: 1.5fr auto auto auto;
+  gap: 14px;
+  padding: 20px;
+}
+
+.appeal-details-overview-card > div {
+  display: grid;
+  gap: 5px;
+}
+
+.appeal-details-overview-card span,
+.appeal-details-reason-card span,
+.appeal-details-review-notes-card span,
+.appeal-evaluation-card-header span,
+.appeal-evaluation-comment-box span,
+.appeal-evaluation-captured-at span,
+.appeal-details-actions-card span {
+  color: #075da3;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.appeal-details-overview-card h3 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 1rem;
+}
+
+.appeal-details-overview-card p {
+  margin: 0;
+  color: #708096;
+  font-size: 0.86rem;
+}
+
+.appeal-details-overview-card strong {
+  color: #26364b;
+  font-size: 0.9rem;
+}
+
+.appeal-details-status-badge {
+  display: inline-flex;
+  width: fit-content;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem !important;
+  font-weight: 800;
+}
+
+.appeal-status-pending {
+  color: #8a5a00 !important;
+  background: #fff4d6;
+}
+
+.appeal-status-accepted {
+  color: #15803d !important;
+  background: #dcfce7;
+}
+
+.appeal-status-rejected {
+  color: #b42318 !important;
+  background: #fef0ef;
+}
+
+.appeal-status-cancelled {
+  color: #6b7280 !important;
+  background: #eef2f6;
+}
+
+.appeal-details-reason-card,
+.appeal-details-review-notes-card {
+  display: grid;
+  gap: 8px;
+  padding: 20px;
+}
+
+.appeal-details-reason-card p,
+.appeal-details-review-notes-card p {
+  margin: 0;
+  color: #53647a;
+  line-height: 1.8;
+}
+
+.appeal-details-review-notes-card small {
+  color: #718096;
+  font-size: 0.8rem;
+}
+
+.appeal-details-comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.appeal-evaluation-card {
+  display: grid;
+  gap: 16px;
+  padding: 20px;
+}
+
+.appeal-evaluation-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.appeal-evaluation-card-header h3 {
+  margin: 6px 0;
+  color: #1f2937;
+  font-size: 1.05rem;
+}
+
+.appeal-evaluation-card-header h3 strong {
+  color: #075da3;
+}
+
+.appeal-evaluation-card-header p {
+  margin: 0;
+  color: #65778c;
+}
+
+.appeal-evaluation-captured-at {
+  display: grid;
+  gap: 5px;
+  min-width: 150px;
+  padding: 10px;
+  border-radius: 12px;
+  background: #f1f7fd;
+}
+
+.appeal-evaluation-captured-at strong {
+  color: #25364b;
+  font-size: 0.82rem;
+}
+
+.appeal-evaluation-comment-box {
+  display: grid;
+  gap: 7px;
+  padding: 13px;
+  border-right: 3px solid #075da3;
+  border-radius: 10px;
+  background: #eef7ff;
+}
+
+.appeal-evaluation-comment-box p {
+  margin: 0;
+  color: #53647a;
+  line-height: 1.75;
+}
+
+.appeal-evaluation-empty-items {
+  padding: 14px;
+  border-radius: 10px;
+  color: #718096;
+  background: #f8fafc;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.appeal-evaluation-items-list {
+  display: grid;
+  gap: 10px;
+}
+
+.appeal-evaluation-item {
+  display: grid;
+  gap: 8px;
+  padding: 14px;
+  border: 1px solid #e7eef6;
+  border-radius: 12px;
+  background: #fbfcfe;
+}
+
+.appeal-evaluation-item > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.appeal-evaluation-item span {
+  color: #26364b;
+  font-size: 0.88rem;
+  font-weight: 900;
+}
+
+.appeal-evaluation-item strong {
+  color: #075da3;
+}
+
+.appeal-evaluation-item p {
+  margin: 0;
+  color: #66778c;
+  line-height: 1.7;
+  font-size: 0.84rem;
+}
+
+.appeal-details-actions-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 20px;
+}
+
+.appeal-details-actions-card h3 {
+  margin: 6px 0;
+  color: #1f2937;
+  font-size: 1.05rem;
+}
+
+.appeal-details-actions-card p {
+  max-width: 700px;
+  margin: 0;
+  color: #6d7f94;
+  line-height: 1.75;
+}
+
+.appeal-details-actions {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.appeal-details-accept-button {
+  border: 0;
+  color: #ffffff;
+  background: #15803d;
+}
+
+.appeal-details-accept-button:hover {
+  background: #166534;
+}
+
+.appeal-details-reject-button {
+  border: 1px solid #f6c7c3;
+  color: #b42318;
+  background: #fff8f7;
+}
+
+.appeal-details-reject-button:hover {
+  background: #fef0ef;
+}
+
+.appeal-details-closed-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 17px;
+  color: #15803d;
+  background: #ecfdf3;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.appeal-details-state-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 28px;
+  color: #526277;
+}
+
+.appeal-details-state-card h2 {
+  margin: 0 0 6px;
+  color: #1f2937;
+  font-size: 1.06rem;
+}
+
+.appeal-details-state-card p {
+  margin: 0;
+  line-height: 1.75;
+}
+
+.appeal-details-state-card.is-error {
+  border-color: #fecdca;
+  color: #b42318;
+  background: #fffaf9;
+}
+
+.appeal-details-retry-button {
+  margin-inline-start: auto;
+  border: 0;
+  color: #ffffff;
+  background: #b42318;
+}
+
+.appeal-review-dialog-overlay {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.56);
+}
+
+.appeal-review-dialog-card {
+  width: min(100%, 640px);
+  padding: clamp(20px, 4vw, 28px);
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.28);
+}
+
+.appeal-review-dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.appeal-review-dialog-header span {
+  display: block;
+  margin-bottom: 7px;
+  color: #075da3;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.appeal-review-dialog-header h3 {
+  margin: 0 0 8px;
+  color: #1f2937;
+  font-size: 1.16rem;
+}
+
+.appeal-review-dialog-header p {
+  margin: 0;
+  color: #6d7f94;
+  line-height: 1.75;
+}
+
+.appeal-review-dialog-close,
+.appeal-review-cancel-button,
+.appeal-review-submit-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.appeal-review-dialog-close,
+.appeal-review-cancel-button {
+  border: 1px solid #d9e3ed;
+  color: #53647a;
+  background: #ffffff;
+}
+
+.appeal-review-dialog-error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding: 12px;
+  border: 1px solid #f6c7c3;
+  border-radius: 11px;
+  color: #b42318;
+  background: #fff8f7;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.appeal-review-dialog-form {
+  display: grid;
+  gap: 20px;
+}
+
+.appeal-review-dialog-form label {
+  display: grid;
+  gap: 8px;
+}
+
+.appeal-review-dialog-form label > span {
+  color: #45576d;
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.appeal-review-dialog-form textarea {
+  width: 100%;
+  resize: vertical;
+  padding: 12px;
+  border: 1px solid #d8e2ed;
+  border-radius: 11px;
+  outline: none;
+  color: #26364b;
+  background: #ffffff;
+  font: inherit;
+  line-height: 1.75;
+}
+
+.appeal-review-dialog-form textarea:focus {
+  border-color: #075da3;
+  box-shadow: 0 0 0 3px rgba(7, 93, 163, 0.1);
+}
+
+.appeal-review-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid #e7edf4;
+}
+
+.appeal-review-submit-button {
+  border: 0;
+  color: #ffffff;
+}
+
+.appeal-review-submit-button.is-accept {
+  background: #15803d;
+}
+
+.appeal-review-submit-button.is-accept:hover:not(:disabled) {
+  background: #166534;
+}
+
+.appeal-review-submit-button.is-reject {
+  background: #b42318;
+}
+
+.appeal-review-submit-button.is-reject:hover:not(:disabled) {
+  background: #912018;
+}
+
+.appeal-review-dialog-close:disabled,
+.appeal-review-cancel-button:disabled,
+.appeal-review-submit-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.appeal-details-spinner {
+  animation: appeal-details-spin 0.8s linear infinite;
+}
+
+@keyframes appeal-details-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 1080px) {
+  .appeal-details-comparison-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .appeal-details-overview-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .appeal-details-header,
+  .appeal-details-actions-card,
+  .appeal-details-state-card,
+  .appeal-review-dialog-header,
+  .appeal-review-dialog-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .appeal-details-actions {
+    flex-direction: column;
+  }
+
+  .appeal-details-refresh-button,
+  .appeal-details-retry-button,
+  .appeal-details-accept-button,
+  .appeal-details-reject-button,
+  .appeal-review-dialog-close,
+  .appeal-review-cancel-button,
+  .appeal-review-submit-button {
+    width: 100%;
+    margin-inline-start: 0;
+  }
+
+  .appeal-details-overview-card {
+    grid-template-columns: 1fr;
+  }
+
+  .appeal-evaluation-card-header,
+  .appeal-evaluation-item > div {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

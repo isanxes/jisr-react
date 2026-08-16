@@ -1,0 +1,134 @@
+.admin-shell {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  min-height: 100vh;
+  background: #f6f8fb;
+}
+
+.admin-sidebar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  height: 100vh;
+  padding: 22px;
+  border-left: 1px solid #e3eaf3;
+  background: #ffffff;
+}
+
+.admin-sidebar-brand {
+  display: grid;
+  gap: 6px;
+  padding: 16px;
+  border-radius: 16px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #075da3, #0d82d8);
+}
+
+.admin-sidebar-brand span {
+  font-size: 0.82rem;
+  font-weight: 800;
+  opacity: 0.9;
+}
+
+.admin-sidebar-brand strong {
+  font-size: 1.15rem;
+}
+
+.admin-sidebar-nav {
+  display: grid;
+  gap: 8px;
+}
+
+.admin-sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 43px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  color: #526277;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.admin-sidebar-link:hover {
+  color: #075da3;
+  background: #f2f8ff;
+}
+
+.admin-sidebar-link.is-active {
+  color: #075da3;
+  background: #e8f4ff;
+}
+
+.admin-sidebar-user {
+  display: grid;
+  gap: 6px;
+  margin-top: auto;
+  padding: 14px;
+  border: 1px solid #e3eaf3;
+  border-radius: 16px;
+  background: #fbfcfe;
+}
+
+.admin-sidebar-user span {
+  color: #7b8aa0;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.admin-sidebar-user strong {
+  overflow-wrap: anywhere;
+  color: #172033;
+  font-size: 0.94rem;
+}
+
+.admin-sidebar-user small {
+  overflow-wrap: anywhere;
+  color: #718096;
+  font-size: 0.78rem;
+}
+
+.admin-sidebar-user button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  margin-top: 8px;
+  border: 0;
+  border-radius: 10px;
+  color: #ffffff;
+  background: #b42318;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.admin-main {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 32px);
+}
+
+@media (max-width: 880px) {
+  .admin-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-sidebar {
+    position: static;
+    height: auto;
+  }
+
+  .admin-sidebar-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .admin-sidebar-nav {
+    grid-template-columns: 1fr;
+  }
+}

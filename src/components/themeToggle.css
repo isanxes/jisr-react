@@ -1,0 +1,63 @@
+.theme-toggle-button {
+  position: fixed;
+  z-index: 1500;
+  top: 18px;
+  left: 18px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 42px;
+  padding: 10px 14px;
+
+  border: 1px solid var(--jisr-border);
+  border-radius: 999px;
+
+  color: var(--jisr-text-strong);
+  background: var(--jisr-surface);
+
+  box-shadow: var(--jisr-shadow);
+  cursor: pointer;
+
+  font-size: 0.82rem;
+  font-weight: 800;
+
+  transition:
+    transform 0.18s ease,
+    border-color 0.18s ease,
+    background-color 0.18s ease,
+    color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.theme-toggle-button:hover {
+  transform: translateY(-1px);
+  border-color: var(--jisr-primary);
+  color: var(--jisr-primary);
+}
+
+.theme-toggle-button:focus-visible {
+  outline: 3px solid rgba(56, 189, 248, 0.28);
+  outline-offset: 3px;
+}
+
+.theme-toggle-button svg {
+  flex-shrink: 0;
+}
+
+@media (max-width: 700px) {
+  .theme-toggle-button {
+    top: auto;
+    right: auto;
+    bottom: 16px;
+    left: 16px;
+    min-height: 40px;
+    padding: 9px 12px;
+  }
+
+  .theme-toggle-button span {
+    display: none;
+  }
+}

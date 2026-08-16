@@ -1,0 +1,736 @@
+.project-evaluation-details-page {
+  display: grid;
+  gap: 24px;
+}
+
+.evaluation-details-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.evaluation-details-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 14px;
+  color: #075da3;
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.evaluation-details-kicker {
+  display: block;
+  margin-bottom: 8px;
+  color: #7b8aa0;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.evaluation-details-header h2 {
+  margin: 0 0 9px;
+  color: #172033;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+.evaluation-details-header p {
+  max-width: 720px;
+  margin: 0;
+  color: #718096;
+  line-height: 1.8;
+}
+
+.evaluation-details-refresh-button,
+.evaluation-details-retry-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.evaluation-details-refresh-button {
+  flex-shrink: 0;
+  border: 1px solid #dbe5ef;
+  color: #075da3;
+  background: #ffffff;
+}
+
+.evaluation-details-refresh-button:hover:not(:disabled) {
+  border-color: #075da3;
+  background: #f5faff;
+}
+
+.evaluation-details-refresh-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.evaluation-details-hero,
+.evaluation-summary-grid article,
+.evaluation-project-card,
+.evaluation-items-section,
+.evaluation-details-state-card {
+  border: 1px solid #e3eaf3;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.05);
+}
+
+.evaluation-details-hero {
+  display: flex;
+  align-items: stretch;
+  gap: 18px;
+  padding: 22px;
+}
+
+.evaluation-grade-box {
+  display: grid;
+  min-width: 180px;
+  place-items: center;
+  padding: 22px;
+  border-radius: 17px;
+  color: #075da3;
+  background: #e9f4ff;
+}
+
+.evaluation-grade-box span {
+  color: #526d88;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.evaluation-grade-box strong {
+  font-size: 2.4rem;
+  line-height: 1;
+}
+
+.evaluation-grade-box small {
+  color: #6f8298;
+  font-weight: 700;
+}
+
+.evaluation-hero-info {
+  display: grid;
+  align-content: center;
+  gap: 12px;
+}
+
+.evaluation-status-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.evaluation-status-badge,
+.evaluation-date-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.evaluation-status-badge {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.evaluation-date-badge {
+  color: #075da3;
+  background: #eef7ff;
+}
+
+.evaluation-hero-info h3 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 1.2rem;
+}
+
+.evaluation-hero-info p {
+  margin: 0;
+  color: #66778c;
+  line-height: 1.8;
+}
+
+.evaluation-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.evaluation-summary-grid article {
+  display: grid;
+  gap: 7px;
+  padding: 18px;
+}
+
+.evaluation-summary-grid svg {
+  color: #075da3;
+}
+
+.evaluation-summary-grid span {
+  color: #728196;
+  font-size: 0.8rem;
+}
+
+.evaluation-summary-grid strong {
+  overflow-wrap: anywhere;
+  color: #233247;
+  font-size: 1.02rem;
+}
+
+.evaluation-project-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px;
+}
+
+.evaluation-project-card span {
+  color: #728196;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.evaluation-project-card h3 {
+  margin: 6px 0 0;
+  color: #24344a;
+  font-size: 1.05rem;
+}
+
+.evaluation-project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.evaluation-project-meta span {
+  padding: 7px 10px;
+  border-radius: 999px;
+  color: #526d88;
+  background: #f1f5f9;
+}
+
+.evaluation-items-section {
+  display: grid;
+  gap: 20px;
+  padding: clamp(20px, 3vw, 28px);
+}
+
+.evaluation-items-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.evaluation-items-heading span {
+  display: block;
+  margin-bottom: 5px;
+  color: #075da3;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.evaluation-items-heading h3 {
+  margin: 0;
+  color: #1d2a3d;
+  font-size: 1.12rem;
+}
+
+.evaluation-items-heading > strong {
+  padding: 7px 10px;
+  border-radius: 999px;
+  color: #526d88;
+  background: #f1f5f9;
+  font-size: 0.8rem;
+}
+
+.evaluation-items-list {
+  display: grid;
+  gap: 14px;
+}
+
+.evaluation-item-card {
+  display: grid;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid #e5edf5;
+  border-radius: 16px;
+  background: #fbfcfe;
+}
+
+.evaluation-item-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.evaluation-item-header span {
+  display: block;
+  margin-bottom: 6px;
+  color: #075da3;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.evaluation-item-header h4 {
+  margin: 0 0 7px;
+  color: #1e2d42;
+  font-size: 1rem;
+}
+
+.evaluation-item-header p {
+  margin: 0;
+  color: #708096;
+  line-height: 1.7;
+  font-size: 0.87rem;
+}
+
+.evaluation-item-score {
+  display: grid;
+  gap: 4px;
+  min-width: 110px;
+  padding: 11px;
+  border-radius: 12px;
+  text-align: center;
+  color: #075da3;
+  background: #e9f4ff;
+}
+
+.evaluation-item-score strong {
+  font-size: 1rem;
+}
+
+.evaluation-item-score small {
+  color: #64758a;
+  font-weight: 700;
+}
+
+.evaluation-score-track {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #dfeaf3;
+}
+
+.evaluation-score-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #075da3;
+}
+
+.evaluation-item-content-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.evaluation-item-content-grid > div,
+.evaluation-links-box,
+.evaluation-anchors-box {
+  display: grid;
+  gap: 7px;
+  padding: 13px;
+  border: 1px solid #e6edf5;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.evaluation-item-content-grid span,
+.evaluation-links-box > span,
+.evaluation-anchors-box > span {
+  color: #075da3;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.evaluation-item-content-grid p {
+  margin: 0;
+  color: #5f7085;
+  line-height: 1.75;
+  font-size: 0.86rem;
+}
+
+.evaluation-links-box > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.evaluation-links-box a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 10px;
+  border-radius: 999px;
+  color: #075da3;
+  text-decoration: none;
+  background: #e9f4ff;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.evaluation-links-box a:hover {
+  background: #dcefff;
+}
+
+.evaluation-anchors-list {
+  display: grid;
+  gap: 7px;
+}
+
+.evaluation-anchors-list p {
+  display: flex;
+  gap: 9px;
+  margin: 0;
+  color: #5f7085;
+  line-height: 1.6;
+  font-size: 0.84rem;
+}
+
+.evaluation-anchors-list strong {
+  display: grid;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 999px;
+  color: #075da3;
+  background: #e9f4ff;
+}
+
+.evaluation-details-state-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 28px;
+  color: #526277;
+}
+
+.evaluation-details-state-card h2 {
+  margin: 0 0 6px;
+  color: #1f2937;
+  font-size: 1.06rem;
+}
+
+.evaluation-details-state-card p {
+  margin: 0;
+  line-height: 1.75;
+}
+
+.evaluation-details-state-card.is-error {
+  border-color: #fecdca;
+  color: #b42318;
+  background: #fffaf9;
+}
+
+.evaluation-details-retry-button {
+  margin-inline-start: auto;
+  border: 0;
+  color: #ffffff;
+  background: #b42318;
+}
+
+.evaluation-details-spinner {
+  animation: evaluation-details-spin 0.8s linear infinite;
+}
+
+@keyframes evaluation-details-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 900px) {
+  .evaluation-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .evaluation-details-hero,
+  .evaluation-project-card,
+  .evaluation-item-header {
+    flex-direction: column;
+  }
+
+  .evaluation-item-content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .evaluation-project-meta {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 560px) {
+  .evaluation-details-header,
+  .evaluation-details-state-card {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .evaluation-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .evaluation-details-refresh-button,
+  .evaluation-details-retry-button {
+    width: 100%;
+    margin-inline-start: 0;
+  }
+
+  .evaluation-grade-box {
+    min-width: 100%;
+  }
+}
+.evaluation-details-edit-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: fit-content;
+  min-height: 40px;
+  padding: 9px 13px;
+  border-radius: 10px;
+  color: #ffffff;
+  text-decoration: none;
+  background: #075da3;
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.evaluation-details-edit-link:hover {
+  background: #064d87;
+}
+
+@media (max-width: 680px) {
+  .evaluation-details-edit-link {
+    width: 100%;
+  }
+}
+.evaluation-details-success-message {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px;
+  border: 1px solid #b7ebc6;
+  border-radius: 12px;
+  color: #15803d;
+  background: #ecfdf3;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.evaluation-details-actions-card {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.evaluation-details-edit-link,
+.evaluation-details-revision-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: fit-content;
+  min-height: 40px;
+  padding: 9px 13px;
+  border-radius: 10px;
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.evaluation-details-edit-link {
+  color: #ffffff;
+  text-decoration: none;
+  background: #075da3;
+}
+
+.evaluation-details-edit-link:hover {
+  background: #064d87;
+}
+
+.evaluation-details-revision-button {
+  border: 1px solid #f6c7c3;
+  color: #b42318;
+  background: #fff8f7;
+  cursor: pointer;
+}
+
+.evaluation-details-revision-button:hover {
+  background: #fef0ef;
+}
+
+.evaluation-revision-dialog-overlay {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.56);
+}
+
+.evaluation-revision-dialog-card {
+  width: min(100%, 640px);
+  padding: clamp(20px, 4vw, 28px);
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.28);
+}
+
+.evaluation-revision-dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.evaluation-revision-dialog-header span {
+  display: block;
+  margin-bottom: 7px;
+  color: #075da3;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.evaluation-revision-dialog-header h3 {
+  margin: 0 0 8px;
+  color: #1f2937;
+  font-size: 1.16rem;
+}
+
+.evaluation-revision-dialog-header p {
+  margin: 0;
+  color: #6d7f94;
+  line-height: 1.75;
+}
+
+.evaluation-revision-dialog-close,
+.evaluation-revision-cancel-button,
+.evaluation-revision-submit-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.evaluation-revision-dialog-close,
+.evaluation-revision-cancel-button {
+  border: 1px solid #d9e3ed;
+  color: #53647a;
+  background: #ffffff;
+}
+
+.evaluation-revision-dialog-error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding: 12px;
+  border: 1px solid #f6c7c3;
+  border-radius: 11px;
+  color: #b42318;
+  background: #fff8f7;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.evaluation-revision-dialog-form {
+  display: grid;
+  gap: 20px;
+}
+
+.evaluation-revision-dialog-form label {
+  display: grid;
+  gap: 8px;
+}
+
+.evaluation-revision-dialog-form label > span {
+  color: #45576d;
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.evaluation-revision-dialog-form textarea {
+  width: 100%;
+  resize: vertical;
+  padding: 12px;
+  border: 1px solid #d8e2ed;
+  border-radius: 11px;
+  outline: none;
+  color: #26364b;
+  background: #ffffff;
+  font: inherit;
+  line-height: 1.75;
+}
+
+.evaluation-revision-dialog-form textarea:focus {
+  border-color: #075da3;
+  box-shadow: 0 0 0 3px rgba(7, 93, 163, 0.1);
+}
+
+.evaluation-revision-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid #e7edf4;
+}
+
+.evaluation-revision-submit-button {
+  border: 0;
+  color: #ffffff;
+  background: #b42318;
+}
+
+.evaluation-revision-submit-button:hover:not(:disabled) {
+  background: #912018;
+}
+
+.evaluation-revision-dialog-close:disabled,
+.evaluation-revision-cancel-button:disabled,
+.evaluation-revision-submit-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+@media (max-width: 680px) {
+  .evaluation-details-actions-card,
+  .evaluation-revision-dialog-header,
+  .evaluation-revision-dialog-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .evaluation-details-edit-link,
+  .evaluation-details-revision-button,
+  .evaluation-revision-dialog-close,
+  .evaluation-revision-cancel-button,
+  .evaluation-revision-submit-button {
+    width: 100%;
+  }
+}

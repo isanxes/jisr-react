@@ -1,0 +1,401 @@
+.project-final-evaluation-page {
+  display: grid;
+  gap: 24px;
+}
+
+.final-evaluation-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.final-evaluation-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 14px;
+  color: #075da3;
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.final-evaluation-kicker {
+  display: block;
+  margin-bottom: 8px;
+  color: #7b8aa0;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.final-evaluation-header h2 {
+  margin: 0 0 9px;
+  color: #172033;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+.final-evaluation-header p {
+  max-width: 740px;
+  margin: 0;
+  color: #718096;
+  line-height: 1.8;
+}
+
+.final-evaluation-refresh-button,
+.final-evaluation-retry-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.final-evaluation-refresh-button {
+  flex-shrink: 0;
+  border: 1px solid #dbe5ef;
+  color: #075da3;
+  background: #ffffff;
+}
+
+.final-evaluation-refresh-button:hover:not(:disabled) {
+  border-color: #075da3;
+  background: #f5faff;
+}
+
+.final-evaluation-refresh-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.final-evaluation-hero,
+.final-evaluation-summary-grid article,
+.final-evaluation-status-grid article,
+.final-evaluation-empty-card,
+.final-evaluation-list-section,
+.final-evaluation-state-card {
+  border: 1px solid #e3eaf3;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.05);
+}
+
+.final-evaluation-hero {
+  display: flex;
+  align-items: stretch;
+  gap: 18px;
+  padding: 22px;
+}
+
+.final-evaluation-average-box {
+  display: grid;
+  min-width: 210px;
+  place-items: center;
+  padding: 24px;
+  border-radius: 17px;
+  color: #075da3;
+  background: #e9f4ff;
+}
+
+.final-evaluation-average-box span {
+  color: #526d88;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.final-evaluation-average-box strong {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.final-evaluation-average-box small {
+  color: #6f8298;
+  font-weight: 700;
+}
+
+.final-evaluation-project-info {
+  display: grid;
+  align-content: center;
+  gap: 8px;
+}
+
+.final-evaluation-project-info > span {
+  color: #075da3;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.final-evaluation-project-info h3 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 1.22rem;
+}
+
+.final-evaluation-project-info p {
+  margin: 0;
+  color: #66778c;
+  line-height: 1.8;
+}
+
+.final-evaluation-summary-grid,
+.final-evaluation-status-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.final-evaluation-summary-grid article,
+.final-evaluation-status-grid article {
+  display: grid;
+  gap: 7px;
+  padding: 18px;
+}
+
+.final-evaluation-summary-grid svg,
+.final-evaluation-status-grid svg {
+  color: #075da3;
+}
+
+.final-evaluation-summary-grid span,
+.final-evaluation-status-grid span {
+  color: #728196;
+  font-size: 0.8rem;
+}
+
+.final-evaluation-summary-grid strong,
+.final-evaluation-status-grid strong {
+  color: #233247;
+  font-size: 1.05rem;
+}
+
+.final-evaluation-empty-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 28px;
+}
+
+.final-evaluation-empty-card svg {
+  color: #075da3;
+}
+
+.final-evaluation-empty-card h3 {
+  margin: 0 0 7px;
+  color: #26364b;
+  font-size: 1.05rem;
+}
+
+.final-evaluation-empty-card p {
+  margin: 0;
+  color: #6d7f94;
+  line-height: 1.75;
+}
+
+.final-evaluation-list-section {
+  display: grid;
+  gap: 20px;
+  padding: clamp(20px, 3vw, 28px);
+}
+
+.final-evaluation-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.final-evaluation-list-heading span {
+  display: block;
+  margin-bottom: 5px;
+  color: #075da3;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.final-evaluation-list-heading h3 {
+  margin: 0;
+  color: #1d2a3d;
+  font-size: 1.12rem;
+}
+
+.final-evaluation-list-heading > strong {
+  padding: 7px 10px;
+  border-radius: 999px;
+  color: #526d88;
+  background: #f1f5f9;
+  font-size: 0.8rem;
+}
+
+.final-evaluation-list {
+  display: grid;
+  gap: 12px;
+}
+
+.final-evaluation-card {
+  display: grid;
+  grid-template-columns: 1fr auto auto auto;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid #e5edf5;
+  border-radius: 15px;
+  background: #fbfcfe;
+}
+
+.final-evaluation-card span {
+  display: block;
+  margin-bottom: 4px;
+  color: #075da3;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.final-evaluation-card h4 {
+  margin: 0 0 4px;
+  color: #1e2d42;
+  font-size: 0.98rem;
+}
+
+.final-evaluation-card p {
+  margin: 0;
+  color: #708096;
+  font-size: 0.84rem;
+}
+
+.final-evaluation-card-grade {
+  display: grid;
+  gap: 3px;
+  padding: 10px 13px;
+  border-radius: 12px;
+  text-align: center;
+  background: #e9f4ff;
+}
+
+.final-evaluation-card-grade strong {
+  color: #075da3;
+  font-size: 1.08rem;
+}
+
+.final-evaluation-card-meta {
+  display: grid;
+  gap: 4px;
+}
+
+.final-evaluation-card-meta span {
+  width: fit-content;
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.final-evaluation-card-meta small {
+  color: #718096;
+}
+
+.final-evaluation-details-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  color: #075da3;
+  text-decoration: none;
+  background: #e9f4ff;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.final-evaluation-details-link:hover {
+  background: #dcefff;
+}
+
+.final-evaluation-state-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 28px;
+  color: #526277;
+}
+
+.final-evaluation-state-card h2 {
+  margin: 0 0 6px;
+  color: #1f2937;
+  font-size: 1.06rem;
+}
+
+.final-evaluation-state-card p {
+  margin: 0;
+  line-height: 1.75;
+}
+
+.final-evaluation-state-card.is-error {
+  border-color: #fecdca;
+  color: #b42318;
+  background: #fffaf9;
+}
+
+.final-evaluation-retry-button {
+  margin-inline-start: auto;
+  border: 0;
+  color: #ffffff;
+  background: #b42318;
+}
+
+.final-evaluation-spinner {
+  animation: final-evaluation-spin 0.8s linear infinite;
+}
+
+@keyframes final-evaluation-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 980px) {
+  .final-evaluation-summary-grid,
+  .final-evaluation-status-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .final-evaluation-card {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .final-evaluation-header,
+  .final-evaluation-hero,
+  .final-evaluation-empty-card,
+  .final-evaluation-state-card {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .final-evaluation-refresh-button,
+  .final-evaluation-retry-button {
+    width: 100%;
+    margin-inline-start: 0;
+  }
+
+  .final-evaluation-average-box {
+    min-width: 100%;
+  }
+
+  .final-evaluation-summary-grid,
+  .final-evaluation-status-grid,
+  .final-evaluation-card {
+    grid-template-columns: 1fr;
+  }
+
+  .final-evaluation-details-link {
+    width: 100%;
+  }
+}

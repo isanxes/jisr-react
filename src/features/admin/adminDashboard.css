@@ -1,0 +1,129 @@
+.admin-dashboard-page {
+  display: grid;
+  gap: 24px;
+}
+
+.admin-dashboard-header span {
+  display: block;
+  margin-bottom: 8px;
+  color: #7b8aa0;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.admin-dashboard-header h2 {
+  margin: 0 0 9px;
+  color: #172033;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+.admin-dashboard-header p {
+  max-width: 780px;
+  margin: 0;
+  color: #718096;
+  line-height: 1.8;
+}
+
+.admin-dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.admin-dashboard-card,
+.admin-dashboard-state-card {
+  border: 1px solid #e3eaf3;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.05);
+}
+
+.admin-dashboard-card {
+  display: grid;
+  gap: 10px;
+  padding: 20px;
+}
+
+.admin-dashboard-card svg {
+  color: #075da3;
+}
+
+.admin-dashboard-card span {
+  color: #718096;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.admin-dashboard-card strong {
+  color: #172033;
+  font-size: 1.6rem;
+}
+
+.admin-dashboard-state-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 28px;
+}
+
+.admin-dashboard-state-card h2 {
+  margin: 0 0 6px;
+  color: #172033;
+  font-size: 1.05rem;
+}
+
+.admin-dashboard-state-card p {
+  margin: 0;
+  color: #718096;
+  line-height: 1.75;
+}
+
+.admin-dashboard-state-card.is-error {
+  border-color: #fecdca;
+  color: #b42318;
+  background: #fffaf9;
+}
+
+.admin-dashboard-state-card button {
+  margin-inline-start: auto;
+  min-height: 38px;
+  padding: 8px 13px;
+  border: 0;
+  border-radius: 10px;
+  color: #ffffff;
+  background: #b42318;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.admin-dashboard-spinner {
+  animation: admin-dashboard-spin 0.8s linear infinite;
+}
+
+@keyframes admin-dashboard-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 1200px) {
+  .admin-dashboard-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .admin-dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-dashboard-state-card {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .admin-dashboard-state-card button {
+    width: 100%;
+    margin-inline-start: 0;
+  }
+}

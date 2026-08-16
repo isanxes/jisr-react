@@ -1,0 +1,423 @@
+.my-revision-evaluations-page {
+  display: grid;
+  gap: 24px;
+}
+
+.my-revision-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.my-revision-kicker {
+  display: block;
+  margin-bottom: 8px;
+  color: #7b8aa0;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.my-revision-header h2 {
+  margin: 0 0 9px;
+  color: #172033;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+.my-revision-header p {
+  max-width: 780px;
+  margin: 0;
+  color: #718096;
+  line-height: 1.8;
+}
+
+.my-revision-refresh-button,
+.my-revision-retry-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.my-revision-refresh-button {
+  border: 1px solid #dbe5ef;
+  color: #075da3;
+  background: #ffffff;
+}
+
+.my-revision-refresh-button:hover:not(:disabled) {
+  border-color: #075da3;
+  background: #f5faff;
+}
+
+.my-revision-refresh-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.my-revision-summary-card,
+.my-revision-empty-card,
+.my-revision-list-section,
+.my-revision-state-card {
+  border: 1px solid #e3eaf3;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.05);
+}
+
+.my-revision-summary-card {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  padding: 20px;
+}
+
+.my-revision-summary-card > div {
+  display: grid;
+  gap: 5px;
+}
+
+.my-revision-summary-card span {
+  color: #075da3;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.my-revision-summary-card strong {
+  color: #26364b;
+  font-size: 1.1rem;
+}
+
+.my-revision-summary-card small {
+  color: #718096;
+}
+
+.my-revision-empty-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 28px;
+}
+
+.my-revision-empty-card svg {
+  color: #075da3;
+}
+
+.my-revision-empty-card h3 {
+  margin: 0 0 7px;
+  color: #26364b;
+  font-size: 1.05rem;
+}
+
+.my-revision-empty-card p {
+  margin: 0;
+  color: #6d7f94;
+  line-height: 1.75;
+}
+
+.my-revision-list-section {
+  display: grid;
+  gap: 20px;
+  padding: clamp(20px, 3vw, 28px);
+}
+
+.my-revision-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.my-revision-list-heading span {
+  display: block;
+  margin-bottom: 5px;
+  color: #075da3;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.my-revision-list-heading h3 {
+  margin: 0;
+  color: #1d2a3d;
+  font-size: 1.12rem;
+}
+
+.my-revision-list-heading > strong {
+  padding: 7px 10px;
+  border-radius: 999px;
+  color: #526d88;
+  background: #f1f5f9;
+  font-size: 0.8rem;
+}
+
+.my-revision-list {
+  display: grid;
+  gap: 14px;
+}
+
+.my-revision-card {
+  display: grid;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid #e5edf5;
+  border-radius: 16px;
+  background: #fbfcfe;
+}
+
+.my-revision-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.my-revision-student {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.my-revision-avatar {
+  display: grid;
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 13px;
+  color: #075da3;
+  background: #e9f4ff;
+}
+
+.my-revision-student span {
+  display: block;
+  margin-bottom: 4px;
+  color: #7c8da2;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.my-revision-student h4 {
+  margin: 0 0 4px;
+  color: #1e2d42;
+  font-size: 1rem;
+}
+
+.my-revision-student p {
+  margin: 0;
+  color: #708096;
+  font-size: 0.86rem;
+}
+
+.my-revision-status-badge {
+  display: inline-flex;
+  width: fit-content;
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: #b45309;
+  background: #fffbeb;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.my-revision-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.my-revision-info-grid > div {
+  display: grid;
+  gap: 5px;
+  padding: 12px;
+  border: 1px solid #e6edf5;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.my-revision-info-grid svg {
+  color: #075da3;
+}
+
+.my-revision-info-grid span {
+  color: #78889c;
+  font-size: 0.74rem;
+}
+
+.my-revision-info-grid strong {
+  overflow-wrap: anywhere;
+  color: #28384d;
+  font-size: 0.84rem;
+}
+
+.my-revision-reason-box {
+  display: grid;
+  gap: 7px;
+  padding: 14px;
+  border: 1px solid #fde68a;
+  border-radius: 13px;
+  background: #fffbeb;
+}
+
+.my-revision-reason-box span {
+  color: #92400e;
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+
+.my-revision-reason-box p {
+  margin: 0;
+  color: #5f370e;
+  line-height: 1.8;
+  font-size: 0.9rem;
+}
+
+.my-revision-reason-box small {
+  color: #9a6a21;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.my-revision-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 13px;
+  border-top: 1px solid #e8eef5;
+}
+
+.my-revision-details-link,
+.my-revision-edit-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.my-revision-details-link {
+  color: #075da3;
+  background: #e9f4ff;
+}
+
+.my-revision-details-link:hover {
+  background: #dcefff;
+}
+
+.my-revision-edit-link {
+  color: #ffffff;
+  background: #075da3;
+}
+
+.my-revision-edit-link:hover {
+  background: #064d87;
+}
+
+.my-revision-pagination-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.my-revision-pagination-actions button {
+  min-height: 38px;
+  padding: 8px 13px;
+  border: 1px solid #dbe5ef;
+  border-radius: 10px;
+  color: #075da3;
+  background: #ffffff;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.my-revision-pagination-actions button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.my-revision-state-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 28px;
+  color: #526277;
+}
+
+.my-revision-state-card h2 {
+  margin: 0 0 6px;
+  color: #1f2937;
+  font-size: 1.06rem;
+}
+
+.my-revision-state-card p {
+  margin: 0;
+  line-height: 1.75;
+}
+
+.my-revision-state-card.is-error {
+  border-color: #fecdca;
+  color: #b42318;
+  background: #fffaf9;
+}
+
+.my-revision-retry-button {
+  margin-inline-start: auto;
+  border: 0;
+  color: #ffffff;
+  background: #b42318;
+}
+
+.my-revision-spinner {
+  animation: my-revision-spin 0.8s linear infinite;
+}
+
+@keyframes my-revision-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 980px) {
+  .my-revision-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .my-revision-header,
+  .my-revision-empty-card,
+  .my-revision-state-card,
+  .my-revision-card-top,
+  .my-revision-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .my-revision-summary-card {
+    grid-template-columns: 1fr;
+  }
+
+  .my-revision-refresh-button,
+  .my-revision-retry-button,
+  .my-revision-details-link,
+  .my-revision-edit-link {
+    width: 100%;
+    margin-inline-start: 0;
+  }
+}
+
+@media (max-width: 460px) {
+  .my-revision-info-grid {
+    grid-template-columns: 1fr;
+  }
+}

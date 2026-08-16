@@ -1,0 +1,593 @@
+.specialization-supervisors-page {
+  display: grid;
+  gap: 24px;
+}
+
+.specialization-supervisors-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.specialization-supervisors-kicker {
+  display: block;
+  margin-bottom: 8px;
+  color: #7b8aa0;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.specialization-supervisors-header h2 {
+  margin: 0 0 9px;
+  color: #172033;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+.specialization-supervisors-header p {
+  max-width: 780px;
+  margin: 0;
+  color: #718096;
+  line-height: 1.8;
+}
+
+.specialization-supervisors-refresh-button,
+.specialization-supervisors-retry-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.specialization-supervisors-refresh-button {
+  flex-shrink: 0;
+  border: 1px solid #dbe5ef;
+  color: #075da3;
+  background: #ffffff;
+}
+
+.specialization-supervisors-refresh-button:hover:not(:disabled) {
+  border-color: #075da3;
+  background: #f5faff;
+}
+
+.specialization-supervisors-refresh-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.specialization-supervisors-summary-grid,
+.specialization-supervisors-empty-card,
+.specialization-supervisors-list-section,
+.specialization-supervisors-state-card {
+  border: 1px solid #e3eaf3;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.05);
+}
+
+.specialization-supervisors-success-message {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px;
+  border: 1px solid #b7ebc6;
+  border-radius: 12px;
+  color: #15803d;
+  background: #ecfdf3;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.specialization-supervisors-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  padding: 20px;
+}
+
+.specialization-supervisors-summary-grid article {
+  display: grid;
+  gap: 7px;
+  padding: 15px;
+  border: 1px solid #e7eef6;
+  border-radius: 14px;
+  background: #fbfcfe;
+}
+
+.specialization-supervisors-summary-grid svg {
+  color: #075da3;
+}
+
+.specialization-supervisors-summary-grid span {
+  color: #718096;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.specialization-supervisors-summary-grid strong {
+  color: #26364b;
+  font-size: 1.25rem;
+}
+
+.specialization-supervisors-empty-card,
+.specialization-supervisors-state-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 28px;
+}
+
+.specialization-supervisors-empty-card svg {
+  color: #075da3;
+}
+
+.specialization-supervisors-empty-card h3,
+.specialization-supervisors-state-card h2 {
+  margin: 0 0 7px;
+  color: #26364b;
+  font-size: 1.05rem;
+}
+
+.specialization-supervisors-empty-card p,
+.specialization-supervisors-state-card p {
+  margin: 0;
+  color: #6d7f94;
+  line-height: 1.75;
+}
+
+.specialization-supervisors-state-card.is-error {
+  border-color: #fecdca;
+  color: #b42318;
+  background: #fffaf9;
+}
+
+.specialization-supervisors-retry-button {
+  margin-inline-start: auto;
+  border: 0;
+  color: #ffffff;
+  background: #b42318;
+}
+
+.specialization-supervisors-list-section {
+  display: grid;
+  gap: 20px;
+  padding: clamp(20px, 3vw, 28px);
+}
+
+.specialization-supervisors-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.specialization-supervisors-list-heading span {
+  display: block;
+  margin-bottom: 5px;
+  color: #075da3;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.specialization-supervisors-list-heading h3 {
+  margin: 0;
+  color: #1d2a3d;
+  font-size: 1.12rem;
+}
+
+.specialization-supervisors-list-heading > strong {
+  padding: 7px 10px;
+  border-radius: 999px;
+  color: #526d88;
+  background: #f1f5f9;
+  font-size: 0.8rem;
+}
+
+.specialization-supervisors-list {
+  display: grid;
+  gap: 14px;
+}
+
+.specialization-supervisor-card {
+  display: grid;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid #e5edf5;
+  border-radius: 16px;
+  background: #fbfcfe;
+}
+
+.specialization-supervisor-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.specialization-supervisor-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.specialization-supervisor-avatar {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 14px;
+  color: #075da3;
+  background: #e9f4ff;
+}
+
+.specialization-supervisor-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.specialization-supervisor-profile span {
+  display: block;
+  margin-bottom: 4px;
+  color: #7c8da2;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.specialization-supervisor-profile h4 {
+  margin: 0 0 4px;
+  color: #1e2d42;
+  font-size: 1rem;
+}
+
+.specialization-supervisor-profile p {
+  margin: 0;
+  color: #708096;
+  font-size: 0.86rem;
+}
+
+.specialization-supervisor-status {
+  display: inline-flex;
+  width: fit-content;
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: #15803d;
+  background: #ecfdf3;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.specialization-supervisor-status.is-blocked {
+  color: #b42318;
+  background: #fff8f7;
+}
+
+.specialization-supervisor-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.specialization-supervisor-info-grid > div {
+  display: grid;
+  gap: 5px;
+  padding: 12px;
+  border: 1px solid #e6edf5;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.specialization-supervisor-info-grid span {
+  color: #78889c;
+  font-size: 0.74rem;
+}
+
+.specialization-supervisor-info-grid strong {
+  overflow-wrap: anywhere;
+  color: #28384d;
+  font-size: 0.84rem;
+}
+
+.specialization-supervisor-blocking-reason,
+.specialization-supervisor-blocked-note {
+  padding: 12px;
+  border-radius: 11px;
+  font-size: 0.84rem;
+  font-weight: 800;
+  line-height: 1.75;
+}
+
+.specialization-supervisor-blocking-reason {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #fde68a;
+  color: #92400e;
+  background: #fffbeb;
+}
+
+.specialization-supervisor-blocked-note {
+  border: 1px solid #f6c7c3;
+  color: #b42318;
+  background: #fff8f7;
+}
+
+.specialization-supervisor-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 13px;
+  border-top: 1px solid #e8eef5;
+}
+
+.specialization-supervisor-block-button,
+.specialization-supervisor-unblock-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.specialization-supervisor-block-button {
+  border: 1px solid #f6c7c3;
+  color: #b42318;
+  background: #fff8f7;
+}
+
+.specialization-supervisor-block-button:hover:not(:disabled) {
+  background: #fef0ef;
+}
+
+.specialization-supervisor-block-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.specialization-supervisor-unblock-button {
+  border: 0;
+  color: #ffffff;
+  background: #15803d;
+}
+
+.specialization-supervisor-unblock-button:hover {
+  background: #166534;
+}
+
+.specialization-supervisor-dialog-overlay {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.56);
+}
+
+.specialization-supervisor-dialog-card {
+  width: min(100%, 640px);
+  padding: clamp(20px, 4vw, 28px);
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.28);
+}
+
+.specialization-supervisor-dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.specialization-supervisor-dialog-header span {
+  display: block;
+  margin-bottom: 7px;
+  color: #075da3;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.specialization-supervisor-dialog-header h3 {
+  margin: 0 0 8px;
+  color: #1f2937;
+  font-size: 1.16rem;
+}
+
+.specialization-supervisor-dialog-header p {
+  margin: 0;
+  color: #6d7f94;
+  line-height: 1.75;
+}
+
+.specialization-supervisor-dialog-close,
+.specialization-supervisor-cancel-button,
+.specialization-supervisor-confirm-block-button,
+.specialization-supervisor-confirm-unblock-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.specialization-supervisor-dialog-close,
+.specialization-supervisor-cancel-button {
+  border: 1px solid #d9e3ed;
+  color: #53647a;
+  background: #ffffff;
+}
+
+.specialization-supervisor-dialog-target {
+  display: grid;
+  gap: 5px;
+  margin-bottom: 16px;
+  padding: 13px;
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+  background: #f5faff;
+}
+
+.specialization-supervisor-dialog-target span {
+  color: #075da3;
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+
+.specialization-supervisor-dialog-target strong {
+  color: #26364b;
+}
+
+.specialization-supervisor-dialog-target small {
+  color: #718096;
+}
+
+.specialization-supervisor-dialog-error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding: 12px;
+  border: 1px solid #f6c7c3;
+  border-radius: 11px;
+  color: #b42318;
+  background: #fff8f7;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.specialization-supervisor-dialog-form {
+  display: grid;
+  gap: 18px;
+}
+
+.specialization-supervisor-dialog-form label {
+  display: grid;
+  gap: 8px;
+}
+
+.specialization-supervisor-dialog-form label > span {
+  color: #45576d;
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.specialization-supervisor-dialog-form textarea {
+  width: 100%;
+  resize: vertical;
+  padding: 12px;
+  border: 1px solid #d8e2ed;
+  border-radius: 11px;
+  outline: none;
+  color: #26364b;
+  background: #ffffff;
+  font: inherit;
+  line-height: 1.75;
+}
+
+.specialization-supervisor-dialog-form textarea:focus {
+  border-color: #075da3;
+  box-shadow: 0 0 0 3px rgba(7, 93, 163, 0.1);
+}
+
+.specialization-supervisor-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid #e7edf4;
+}
+
+.specialization-supervisor-confirm-block-button {
+  border: 0;
+  color: #ffffff;
+  background: #b42318;
+}
+
+.specialization-supervisor-confirm-block-button:hover:not(:disabled) {
+  background: #912018;
+}
+
+.specialization-supervisor-confirm-unblock-button {
+  border: 0;
+  color: #ffffff;
+  background: #15803d;
+}
+
+.specialization-supervisor-confirm-unblock-button:hover:not(:disabled) {
+  background: #166534;
+}
+
+.specialization-supervisor-dialog-close:disabled,
+.specialization-supervisor-cancel-button:disabled,
+.specialization-supervisor-confirm-block-button:disabled,
+.specialization-supervisor-confirm-unblock-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.specialization-supervisors-spinner {
+  animation: specialization-supervisors-spin 0.8s linear infinite;
+}
+
+@keyframes specialization-supervisors-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 980px) {
+  .specialization-supervisors-summary-grid,
+  .specialization-supervisor-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .specialization-supervisors-header,
+  .specialization-supervisors-empty-card,
+  .specialization-supervisors-state-card,
+  .specialization-supervisor-top,
+  .specialization-supervisor-actions,
+  .specialization-supervisor-dialog-header,
+  .specialization-supervisor-dialog-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .specialization-supervisors-summary-grid,
+  .specialization-supervisor-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .specialization-supervisors-refresh-button,
+  .specialization-supervisors-retry-button,
+  .specialization-supervisor-block-button,
+  .specialization-supervisor-unblock-button,
+  .specialization-supervisor-dialog-close,
+  .specialization-supervisor-cancel-button,
+  .specialization-supervisor-confirm-block-button,
+  .specialization-supervisor-confirm-unblock-button {
+    width: 100%;
+    margin-inline-start: 0;
+  }
+}

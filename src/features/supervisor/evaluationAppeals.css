@@ -1,0 +1,417 @@
+.evaluation-appeals-page {
+  display: grid;
+  gap: 24px;
+}
+
+.evaluation-appeals-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.evaluation-appeals-kicker {
+  display: block;
+  margin-bottom: 8px;
+  color: #7b8aa0;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.evaluation-appeals-header h2 {
+  margin: 0 0 9px;
+  color: #172033;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+.evaluation-appeals-header p {
+  max-width: 760px;
+  margin: 0;
+  color: #718096;
+  line-height: 1.8;
+}
+
+.evaluation-appeals-refresh-button,
+.evaluation-appeals-retry-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.evaluation-appeals-refresh-button {
+  flex-shrink: 0;
+  border: 1px solid #dbe5ef;
+  color: #075da3;
+  background: #ffffff;
+}
+
+.evaluation-appeals-refresh-button:hover:not(:disabled) {
+  border-color: #075da3;
+  background: #f5faff;
+}
+
+.evaluation-appeals-refresh-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.evaluation-appeals-toolbar,
+.evaluation-appeals-empty-card,
+.evaluation-appeals-list-section,
+.evaluation-appeals-state-card {
+  border: 1px solid #e3eaf3;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.05);
+}
+
+.evaluation-appeals-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px;
+}
+
+.evaluation-appeals-toolbar > div:first-child {
+  display: grid;
+  gap: 8px;
+}
+
+.evaluation-appeals-toolbar span {
+  color: #526277;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.evaluation-appeals-toolbar select {
+  min-height: 42px;
+  min-width: 220px;
+  padding: 8px 11px;
+  border: 1px solid #d8e2ed;
+  border-radius: 10px;
+  outline: none;
+  color: #26364b;
+  background: #ffffff;
+  font: inherit;
+}
+
+.evaluation-appeals-toolbar select:focus {
+  border-color: #075da3;
+  box-shadow: 0 0 0 3px rgba(7, 93, 163, 0.1);
+}
+
+.evaluation-appeals-pagination-summary {
+  color: #718096;
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.evaluation-appeals-empty-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 28px;
+}
+
+.evaluation-appeals-empty-card svg {
+  flex-shrink: 0;
+  color: #075da3;
+}
+
+.evaluation-appeals-empty-card h3 {
+  margin: 0 0 7px;
+  color: #26364b;
+  font-size: 1.05rem;
+}
+
+.evaluation-appeals-empty-card p {
+  margin: 0;
+  color: #6d7f94;
+  line-height: 1.75;
+}
+
+.evaluation-appeals-list-section {
+  display: grid;
+  gap: 20px;
+  padding: clamp(20px, 3vw, 28px);
+}
+
+.evaluation-appeals-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.evaluation-appeals-list-heading span {
+  display: block;
+  margin-bottom: 5px;
+  color: #075da3;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.evaluation-appeals-list-heading h3 {
+  margin: 0;
+  color: #1d2a3d;
+  font-size: 1.12rem;
+}
+
+.evaluation-appeals-list-heading > strong {
+  padding: 7px 10px;
+  border-radius: 999px;
+  color: #526d88;
+  background: #f1f5f9;
+  font-size: 0.8rem;
+}
+
+.evaluation-appeals-list {
+  display: grid;
+  gap: 14px;
+}
+
+.evaluation-appeal-card {
+  display: grid;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid #e5edf5;
+  border-radius: 16px;
+  background: #fbfcfe;
+}
+
+.evaluation-appeal-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.evaluation-appeal-student {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.evaluation-appeal-avatar {
+  display: grid;
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 13px;
+  color: #075da3;
+  background: #e9f4ff;
+}
+
+.evaluation-appeal-student span {
+  display: block;
+  margin-bottom: 4px;
+  color: #7c8da2;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.evaluation-appeal-student h4 {
+  margin: 0 0 4px;
+  color: #1e2d42;
+  font-size: 1rem;
+}
+
+.evaluation-appeal-student p {
+  margin: 0;
+  color: #708096;
+  font-size: 0.86rem;
+}
+
+.evaluation-appeal-status-badge {
+  display: inline-flex;
+  width: fit-content;
+  flex-shrink: 0;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.appeal-status-pending {
+  color: #8a5a00;
+  background: #fff4d6;
+}
+
+.appeal-status-accepted {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.appeal-status-rejected {
+  color: #b42318;
+  background: #fef0ef;
+}
+
+.appeal-status-cancelled {
+  color: #6b7280;
+  background: #eef2f6;
+}
+
+.evaluation-appeal-reason {
+  padding: 13px;
+  border-right: 3px solid #075da3;
+  border-radius: 10px;
+  background: #eef7ff;
+}
+
+.evaluation-appeal-reason span {
+  display: block;
+  margin-bottom: 6px;
+  color: #075da3;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.evaluation-appeal-reason p {
+  margin: 0;
+  color: #53647a;
+  line-height: 1.75;
+  font-size: 0.88rem;
+}
+
+.evaluation-appeal-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.evaluation-appeal-info-grid > div {
+  display: grid;
+  gap: 5px;
+  padding: 12px;
+  border: 1px solid #e6edf5;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.evaluation-appeal-info-grid svg {
+  color: #075da3;
+}
+
+.evaluation-appeal-info-grid span {
+  color: #78889c;
+  font-size: 0.74rem;
+}
+
+.evaluation-appeal-info-grid strong {
+  overflow-wrap: anywhere;
+  color: #28384d;
+  font-size: 0.84rem;
+}
+
+.evaluation-appeal-card-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 13px;
+  border-top: 1px solid #e8eef5;
+}
+
+.evaluation-appeal-details-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  color: #075da3;
+  text-decoration: none;
+  background: #e9f4ff;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.evaluation-appeal-details-link:hover {
+  background: #dcefff;
+}
+
+.evaluation-appeals-state-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 28px;
+  color: #526277;
+}
+
+.evaluation-appeals-state-card h2 {
+  margin: 0 0 6px;
+  color: #1f2937;
+  font-size: 1.06rem;
+}
+
+.evaluation-appeals-state-card p {
+  margin: 0;
+  line-height: 1.75;
+}
+
+.evaluation-appeals-state-card.is-error {
+  border-color: #fecdca;
+  color: #b42318;
+  background: #fffaf9;
+}
+
+.evaluation-appeals-retry-button {
+  margin-inline-start: auto;
+  border: 0;
+  color: #ffffff;
+  background: #b42318;
+}
+
+.evaluation-appeals-spinner {
+  animation: evaluation-appeals-spin 0.8s linear infinite;
+}
+
+@keyframes evaluation-appeals-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 980px) {
+  .evaluation-appeal-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .evaluation-appeals-header,
+  .evaluation-appeals-toolbar,
+  .evaluation-appeals-empty-card,
+  .evaluation-appeals-state-card,
+  .evaluation-appeal-card-top {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .evaluation-appeals-refresh-button,
+  .evaluation-appeals-retry-button,
+  .evaluation-appeals-toolbar select,
+  .evaluation-appeal-details-link {
+    width: 100%;
+    margin-inline-start: 0;
+  }
+
+  .evaluation-appeal-card-footer {
+    justify-content: stretch;
+  }
+}
+
+@media (max-width: 460px) {
+  .evaluation-appeal-info-grid {
+    grid-template-columns: 1fr;
+  }
+}

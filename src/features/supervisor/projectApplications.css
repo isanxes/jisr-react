@@ -1,0 +1,599 @@
+.project-applications-page {
+  display: grid;
+  gap: 24px;
+}
+
+.applications-page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.applications-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 14px;
+  color: #075da3;
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.applications-page-kicker {
+  display: block;
+  margin-bottom: 8px;
+  color: #7b8aa0;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.applications-page-header h2 {
+  margin: 0 0 9px;
+  color: #172033;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+.applications-page-header p {
+  max-width: 720px;
+  margin: 0;
+  color: #718096;
+  line-height: 1.8;
+}
+
+.applications-refresh-button,
+.applications-retry-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.applications-refresh-button {
+  flex-shrink: 0;
+  border: 1px solid #dbe5ef;
+  color: #075da3;
+  background: #ffffff;
+}
+
+.applications-refresh-button:hover:not(:disabled) {
+  border-color: #075da3;
+  background: #f5faff;
+}
+
+.applications-refresh-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.applications-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.applications-summary-grid article,
+.applications-empty-card,
+.applications-list-section,
+.applications-state-card {
+  border: 1px solid #e3eaf3;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.05);
+}
+
+.applications-summary-grid article {
+  display: grid;
+  gap: 7px;
+  padding: 18px;
+}
+
+.applications-summary-grid svg {
+  color: #075da3;
+}
+
+.applications-summary-grid span {
+  color: #728196;
+  font-size: 0.8rem;
+}
+
+.applications-summary-grid strong {
+  color: #233247;
+  font-size: 1.05rem;
+}
+
+.applications-empty-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 28px;
+}
+
+.applications-empty-icon {
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 16px;
+  color: #075da3;
+  background: #e9f4ff;
+}
+
+.applications-empty-card h3 {
+  margin: 0 0 7px;
+  color: #26364b;
+  font-size: 1.05rem;
+}
+
+.applications-empty-card p {
+  margin: 0;
+  color: #6d7f94;
+  line-height: 1.75;
+}
+
+.applications-list-section {
+  display: grid;
+  gap: 20px;
+  padding: clamp(20px, 3vw, 28px);
+}
+
+.applications-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.applications-list-heading span {
+  display: block;
+  margin-bottom: 5px;
+  color: #075da3;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.applications-list-heading h3 {
+  margin: 0;
+  color: #1d2a3d;
+  font-size: 1.12rem;
+}
+
+.applications-list-heading > strong {
+  padding: 7px 10px;
+  border-radius: 999px;
+  color: #526d88;
+  background: #f1f5f9;
+  font-size: 0.8rem;
+}
+
+.applications-list {
+  display: grid;
+  gap: 14px;
+}
+
+.application-card {
+  display: grid;
+  gap: 17px;
+  padding: 18px;
+  border: 1px solid #e5edf5;
+  border-radius: 16px;
+  background: #fbfcfe;
+}
+
+.application-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.application-student-summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.application-student-avatar {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 13px;
+  color: #075da3;
+  background: #e9f4ff;
+  font-size: 0.88rem;
+  font-weight: 900;
+}
+
+.application-reference {
+  display: block;
+  margin-bottom: 4px;
+  color: #7c8da2;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.application-card h4 {
+  margin: 0 0 4px;
+  color: #1e2d42;
+  font-size: 1rem;
+}
+
+.application-card p {
+  margin: 0;
+  color: #708096;
+  line-height: 1.65;
+  font-size: 0.86rem;
+}
+
+.application-status-badge {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.application-status-pending {
+  color: #8a5a00;
+  background: #fff4d6;
+}
+
+.application-status-accepted {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.application-status-rejected {
+  color: #b42318;
+  background: #fef0ef;
+}
+
+.application-status-unknown {
+  color: #5a6879;
+  background: #eef2f6;
+}
+
+.application-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.application-info-grid > div {
+  display: grid;
+  gap: 5px;
+  padding: 12px;
+  border: 1px solid #e6edf5;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.application-info-grid svg {
+  color: #075da3;
+}
+
+.application-info-grid span {
+  color: #78889c;
+  font-size: 0.76rem;
+}
+
+.application-info-grid strong {
+  overflow-wrap: anywhere;
+  color: #28384d;
+  font-size: 0.84rem;
+}
+
+.application-message-box {
+  padding: 13px;
+  border-right: 3px solid #075da3;
+  border-radius: 10px;
+  color: #53647a;
+  background: #eef7ff;
+}
+
+.application-message-box strong {
+  color: #075da3;
+  font-size: 0.84rem;
+}
+
+.application-message-box p {
+  margin-top: 6px;
+}
+
+.application-accepted-note {
+  padding: 11px 13px;
+  border: 1px solid #b7ebc6;
+  border-radius: 10px;
+  color: #23733f;
+  background: #ecfdf3;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.application-card-footer {
+  padding-top: 13px;
+  border-top: 1px solid #e8eef5;
+  color: #728196;
+  font-size: 0.78rem;
+}
+
+.applications-state-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 28px;
+  color: #526277;
+}
+
+.applications-state-card h2 {
+  margin: 0 0 6px;
+  color: #1f2937;
+  font-size: 1.06rem;
+}
+
+.applications-state-card p {
+  margin: 0;
+  line-height: 1.75;
+}
+
+.applications-state-card.is-error {
+  border-color: #fecdca;
+  color: #b42318;
+  background: #fffaf9;
+}
+
+.applications-retry-button {
+  margin-inline-start: auto;
+  border: 0;
+  color: #ffffff;
+  background: #b42318;
+}
+
+.applications-spinner {
+  animation: applications-spin 0.8s linear infinite;
+}
+
+@keyframes applications-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 900px) {
+  .applications-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .applications-page-header,
+  .applications-empty-card,
+  .applications-state-card {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .applications-refresh-button,
+  .applications-retry-button {
+    width: 100%;
+    margin-inline-start: 0;
+  }
+
+  .application-card-top {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .application-status-badge {
+    width: fit-content;
+  }
+
+  .applications-list-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .applications-list-heading > strong {
+    width: fit-content;
+  }
+}
+
+@media (max-width: 460px) {
+  .applications-summary-grid,
+  .application-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.applications-success-message,
+.applications-error-message {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.applications-success-message {
+  border: 1px solid #b7ebc6;
+  color: #23733f;
+  background: #ecfdf3;
+}
+
+.applications-error-message {
+  border: 1px solid #fecdca;
+  color: #b42318;
+  background: #fff1f0;
+}
+
+.application-actions {
+  display: flex;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid #e8eef5;
+}
+
+.application-accept-button,
+.application-reject-button,
+.application-cancel-button,
+.application-confirm-accept-button,
+.application-confirm-reject-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.application-accept-button {
+  border: 1px solid #b7ebc6;
+  color: #17783a;
+  background: #ecfdf3;
+}
+
+.application-accept-button:hover:not(:disabled) {
+  background: #d8f9e2;
+}
+
+.application-reject-button {
+  border: 1px solid #f7c4c0;
+  color: #b42318;
+  background: #fff1f0;
+}
+
+.application-reject-button:hover:not(:disabled) {
+  background: #ffe1df;
+}
+
+.application-accept-button:disabled,
+.application-reject-button:disabled,
+.application-cancel-button:disabled,
+.application-confirm-accept-button:disabled,
+.application-confirm-reject-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.application-confirmation-overlay {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.52);
+}
+
+.application-confirmation-dialog {
+  width: min(100%, 470px);
+  display: grid;
+  justify-items: center;
+  gap: 15px;
+  padding: 28px;
+  border: 1px solid #e3eaf3;
+  border-radius: 21px;
+  text-align: center;
+  background: #ffffff;
+  box-shadow: 0 28px 70px rgba(15, 23, 42, 0.3);
+}
+
+.application-confirmation-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 17px;
+}
+
+.application-confirmation-icon.is-accept {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.application-confirmation-icon.is-reject {
+  color: #b42318;
+  background: #fff1f0;
+}
+
+.application-confirmation-dialog h3 {
+  margin: 0;
+  color: #243348;
+  font-size: 1.15rem;
+}
+
+.application-confirmation-dialog p {
+  margin: 0;
+  color: #6f7f93;
+  line-height: 1.8;
+}
+
+.application-confirmation-actions {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.application-cancel-button {
+  flex: 1;
+  border: 1px solid #dbe5ef;
+  color: #526277;
+  background: #ffffff;
+}
+
+.application-confirm-accept-button,
+.application-confirm-reject-button {
+  flex: 1.25;
+  border: 0;
+  color: #ffffff;
+}
+
+.application-confirm-accept-button {
+  background: #15803d;
+}
+
+.application-confirm-accept-button:hover:not(:disabled) {
+  background: #126b32;
+}
+
+.application-confirm-reject-button {
+  background: #b42318;
+}
+
+.application-confirm-reject-button:hover:not(:disabled) {
+  background: #961d14;
+}
+
+@media (max-width: 500px) {
+  .application-actions,
+  .application-confirmation-actions {
+    flex-direction: column;
+  }
+
+  .application-accept-button,
+  .application-reject-button,
+  .application-cancel-button,
+  .application-confirm-accept-button,
+  .application-confirm-reject-button {
+    width: 100%;
+  }
+}

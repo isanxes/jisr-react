@@ -1,0 +1,410 @@
+.project-student-evaluation-page {
+  display: grid;
+  gap: 24px;
+}
+
+.student-evaluation-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.student-evaluation-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 14px;
+  color: #075da3;
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.student-evaluation-kicker {
+  display: block;
+  margin-bottom: 8px;
+  color: #7b8aa0;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.student-evaluation-header h2 {
+  margin: 0 0 9px;
+  color: #172033;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+.student-evaluation-header p {
+  max-width: 720px;
+  margin: 0;
+  color: #718096;
+  line-height: 1.8;
+}
+
+.student-evaluation-student-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(100%, 310px);
+  padding: 15px;
+  border: 1px solid #dceaf6;
+  border-radius: 15px;
+  color: #075da3;
+  background: #f5faff;
+}
+
+.student-evaluation-student-card div {
+  display: grid;
+  gap: 3px;
+}
+
+.student-evaluation-student-card span {
+  color: #74869b;
+  font-size: 0.75rem;
+}
+
+.student-evaluation-student-card strong {
+  color: #28384d;
+  font-size: 0.9rem;
+}
+
+.student-evaluation-student-card small {
+  overflow-wrap: anywhere;
+  color: #66778c;
+  font-size: 0.76rem;
+}
+
+.student-evaluation-form {
+  display: grid;
+  gap: 18px;
+}
+
+.student-evaluation-general-card,
+.student-evaluation-criterion-card,
+.student-evaluation-score-summary,
+.student-evaluation-state-card,
+.student-evaluation-success-card {
+  border: 1px solid #e3eaf3;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.05);
+}
+
+.student-evaluation-general-card,
+.student-evaluation-criterion-card {
+  display: grid;
+  gap: 18px;
+  padding: clamp(20px, 3vw, 28px);
+}
+
+.student-evaluation-card-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.student-evaluation-card-heading svg {
+  color: #075da3;
+}
+
+.student-evaluation-card-heading h3,
+.student-evaluation-criterion-header h3 {
+  margin: 0 0 6px;
+  color: #26364b;
+  font-size: 1.04rem;
+}
+
+.student-evaluation-card-heading p,
+.student-evaluation-criterion-header p {
+  margin: 0;
+  color: #718096;
+  line-height: 1.7;
+}
+
+.student-evaluation-general-card textarea,
+.student-evaluation-field input,
+.student-evaluation-field textarea {
+  width: 100%;
+  border: 1px solid #d8e2ed;
+  border-radius: 11px;
+  outline: none;
+  color: #26364b;
+  background: #ffffff;
+  font: inherit;
+}
+
+.student-evaluation-general-card textarea,
+.student-evaluation-field textarea {
+  resize: vertical;
+  padding: 12px;
+  line-height: 1.75;
+}
+
+.student-evaluation-field input {
+  min-height: 44px;
+  padding: 10px 12px;
+}
+
+.student-evaluation-general-card textarea:focus,
+.student-evaluation-field input:focus,
+.student-evaluation-field textarea:focus {
+  border-color: #075da3;
+  box-shadow: 0 0 0 3px rgba(7, 93, 163, 0.1);
+}
+
+.student-evaluation-score-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 18px;
+  color: #075da3;
+  background: #f5faff;
+}
+
+.student-evaluation-score-summary span {
+  color: #63758b;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.student-evaluation-score-summary strong {
+  font-size: 1.45rem;
+}
+
+.student-evaluation-criterion-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.student-evaluation-criterion-header span {
+  display: block;
+  margin-bottom: 6px;
+  color: #075da3;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.student-evaluation-weight-badge {
+  height: fit-content;
+  flex-shrink: 0;
+  padding: 7px 10px;
+  border-radius: 999px;
+  color: #075da3;
+  background: #e9f4ff;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.student-evaluation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.student-evaluation-field {
+  display: grid;
+  gap: 8px;
+}
+
+.student-evaluation-field-full {
+  grid-column: 1 / -1;
+}
+
+.student-evaluation-field > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #45576d;
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.student-evaluation-field small {
+  color: #075da3;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.student-evaluation-submit-bar {
+  position: sticky;
+  bottom: 14px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid #dceaf6;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 16px 45px rgba(15, 23, 42, 0.1);
+}
+
+.student-evaluation-submit-bar p {
+  margin: 0;
+  color: #6d7f94;
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+.student-evaluation-submit-bar code {
+  color: #075da3;
+  font-weight: 800;
+}
+
+.student-evaluation-submit-button,
+.student-evaluation-primary-link,
+.student-evaluation-secondary-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 43px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-size: 0.87rem;
+  font-weight: 800;
+}
+
+.student-evaluation-submit-button,
+.student-evaluation-primary-link {
+  border: 0;
+  color: #ffffff;
+  cursor: pointer;
+  text-decoration: none;
+  background: #075da3;
+}
+
+.student-evaluation-submit-button:hover:not(:disabled),
+.student-evaluation-primary-link:hover {
+  background: #064d87;
+}
+
+.student-evaluation-submit-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.student-evaluation-secondary-link {
+  border: 1px solid #bfd8eb;
+  color: #075da3;
+  text-decoration: none;
+  background: #ffffff;
+}
+
+.student-evaluation-secondary-link:hover {
+  background: #f5faff;
+}
+
+.student-evaluation-inline-error {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px;
+  border: 1px solid #f6c7c3;
+  border-radius: 12px;
+  color: #b42318;
+  background: #fff8f7;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.student-evaluation-state-card,
+.student-evaluation-success-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 28px;
+}
+
+.student-evaluation-state-card h2,
+.student-evaluation-success-card h2 {
+  margin: 0 0 6px;
+  color: #1f2937;
+  font-size: 1.06rem;
+}
+
+.student-evaluation-state-card p,
+.student-evaluation-success-card p {
+  margin: 0;
+  color: #697a90;
+  line-height: 1.75;
+}
+
+.student-evaluation-success-card {
+  align-items: flex-start;
+}
+
+.student-evaluation-success-icon {
+  display: grid;
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 16px;
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.student-evaluation-success-card > div:nth-child(2) > span {
+  display: block;
+  margin-bottom: 5px;
+  color: #15803d;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.student-evaluation-success-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-inline-start: auto;
+}
+
+.student-evaluation-spinner {
+  animation: student-evaluation-spin 0.8s linear infinite;
+}
+
+@keyframes student-evaluation-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 760px) {
+  .student-evaluation-header,
+  .student-evaluation-criterion-header,
+  .student-evaluation-submit-bar,
+  .student-evaluation-state-card,
+  .student-evaluation-success-card {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .student-evaluation-student-card {
+    width: 100%;
+  }
+
+  .student-evaluation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .student-evaluation-field-full {
+    grid-column: auto;
+  }
+
+  .student-evaluation-submit-button,
+  .student-evaluation-primary-link,
+  .student-evaluation-secondary-link,
+  .student-evaluation-success-actions {
+    width: 100%;
+    margin-inline-start: 0;
+  }
+
+  .student-evaluation-success-actions {
+    flex-direction: column;
+  }
+}

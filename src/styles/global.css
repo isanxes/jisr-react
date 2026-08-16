@@ -1,0 +1,170 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap");
+
+:root {
+  color-scheme: light;
+
+  --jisr-bg: #f7f8fb;
+  --jisr-surface: #ffffff;
+  --jisr-surface-soft: #fbfcfe;
+  --jisr-surface-muted: #f1f5f9;
+
+  --jisr-text: #1f2937;
+  --jisr-text-strong: #172033;
+  --jisr-text-muted: #718096;
+
+  --jisr-primary: #075da3;
+  --jisr-primary-hover: #064d87;
+  --jisr-primary-soft: #e9f4ff;
+
+  --jisr-success: #15803d;
+  --jisr-success-soft: #ecfdf3;
+
+  --jisr-danger: #b42318;
+  --jisr-danger-soft: #fff8f7;
+
+  --jisr-warning: #92400e;
+  --jisr-warning-soft: #fffbeb;
+
+  --jisr-border: #e3eaf3;
+  --jisr-border-strong: #d8e2ed;
+
+  --jisr-shadow: 0 12px 35px rgba(15, 23, 42, 0.05);
+  --jisr-shadow-strong: 0 24px 70px rgba(15, 23, 42, 0.28);
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  --jisr-bg: #0f172a;
+  --jisr-surface: #111827;
+  --jisr-surface-soft: #162033;
+  --jisr-surface-muted: #1e293b;
+
+  --jisr-text: #e5e7eb;
+  --jisr-text-strong: #f8fafc;
+  --jisr-text-muted: #94a3b8;
+
+  --jisr-primary: #38bdf8;
+  --jisr-primary-hover: #0ea5e9;
+  --jisr-primary-soft: rgba(56, 189, 248, 0.12);
+
+  --jisr-success: #22c55e;
+  --jisr-success-soft: rgba(34, 197, 94, 0.13);
+
+  --jisr-danger: #f87171;
+  --jisr-danger-soft: rgba(248, 113, 113, 0.12);
+
+  --jisr-warning: #facc15;
+  --jisr-warning-soft: rgba(250, 204, 21, 0.13);
+
+  --jisr-border: #263244;
+  --jisr-border-strong: #334155;
+
+  --jisr-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+  --jisr-shadow-strong: 0 24px 70px rgba(0, 0, 0, 0.45);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  direction: rtl;
+  background-color: var(--jisr-bg);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: "Cairo", Tahoma, Arial, sans-serif;
+  background-color: var(--jisr-bg);
+  color: var(--jisr-text);
+  text-rendering: optimizeLegibility;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+input,
+select,
+textarea {
+  color: var(--jisr-text);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  color: #ffffff;
+  background: var(--jisr-primary);
+}
+
+/* Compatibility layer للصفحات الموجودة التي فيها ألوان مكتوبة يدويًا */
+html[data-theme="dark"] .auth-page,
+html[data-theme="dark"] .otp-page,
+html[data-theme="dark"] .admin-shell,
+html[data-theme="dark"] .supervisor-shell {
+  background: var(--jisr-bg) !important;
+  color: var(--jisr-text) !important;
+}
+
+html[data-theme="dark"] [class*="card"],
+html[data-theme="dark"] [class*="section"],
+html[data-theme="dark"] [class*="toolbar"],
+html[data-theme="dark"] [class*="dialog"],
+html[data-theme="dark"] [class*="sidebar"],
+html[data-theme="dark"] [class*="list-section"],
+html[data-theme="dark"] [class*="empty"],
+html[data-theme="dark"] [class*="state"] {
+  border-color: var(--jisr-border) !important;
+  background-color: var(--jisr-surface) !important;
+  color: var(--jisr-text) !important;
+  box-shadow: var(--jisr-shadow) !important;
+}
+
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4,
+html[data-theme="dark"] h5,
+html[data-theme="dark"] h6,
+html[data-theme="dark"] strong {
+  color: var(--jisr-text-strong) !important;
+}
+
+html[data-theme="dark"] p,
+html[data-theme="dark"] small {
+  color: var(--jisr-text-muted) !important;
+}
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea {
+  border-color: var(--jisr-border-strong) !important;
+  background-color: #0b1220 !important;
+  color: var(--jisr-text) !important;
+}
+
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+  color: #64748b !important;
+}
+
+html[data-theme="dark"] .is-active {
+  border-color: var(--jisr-primary) !important;
+  background-color: var(--jisr-primary-soft) !important;
+  color: var(--jisr-primary) !important;
+}
